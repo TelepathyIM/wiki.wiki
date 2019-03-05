@@ -46,17 +46,17 @@ Reproduce crash and then dump backtrace:
 #2  dcOption (this=0x0)
     at /usr/src/debug/telegram-qt-0.2.0/TelegramQt/ClientConnection.hpp:21
 #3  Telegram::Client::AuthOperationPrivate::requestAuthCode (this=0xb8bb25a8) 
-    at /usr/src/debug/telegram-qt-0.2.0/TelegramQt/Operations/ClientAuthOperation.cpp:166
+    at /usr/src/debug/telegram-qt-0.2.0/TelegramQt/ClientAuthOperation.cpp:166
 #4  0xad73e244 in Telegram::PendingOperation::start (this=0xb8c879d0)
     at /usr/src/debug/telegram-qt-0.2.0/TelegramQt/PendingOperation.cpp:37
-#5  0xad76f4d0 in Telegram::Client::AuthOperation::submitPhoneNumber (this=<optimized out>, phoneNumber=...)
-    at /usr/src/debug/telegram-qt-0.2.0/TelegramQt/Operations/ClientAuthOperation.cpp:245
-#6  0xad820cbc in Telegram::Client::DeclarativeAuthOperation::submitPhoneNumber (this=0xb8a65410, phoneNumber=...)
-    at /usr/src/debug/telegram-qt-0.2.0/imports/TelegramQtQml/DeclarativeAuthOperation.cpp:130
+#5  0xad76f4d0 in Telegram::Client::AuthOperation::submitPhoneNumber (...)
+    at /usr/src/debug/telegram-qt-0.2.0/TelegramQt/ClientAuthOperation.cpp:245
+#6  0xad820cbc in Telegram::Client::DeclarativeAuthOperation::submitPhoneNumber (...)
+    at /usr/src/debug/telegram-qt-0.2.0/imports/DeclarativeAuthOperation.cpp:130
 #7  0xad823e4e in Telegram::Client::DeclarativeAuthOperation::qt_static_metacall (...)
-    at /usr/src/debug/telegram-qt-0.2.0/build/imports/TelegramQtQml/moc_DeclarativeAuthOperation.cpp:246
+    at /usr/src/debug/telegram-qt-0.2.0/build/imports/moc_DeclarativeAuthOperation.cpp:246
 #8  0xad825008 in Telegram::Client::DeclarativeAuthOperation::qt_metacall (...)
-    at /usr/src/debug/telegram-qt-0.2.0/build/imports/TelegramQtQml/moc_DeclarativeAuthOperation.cpp:426
+    at /usr/src/debug/telegram-qt-0.2.0/build/imports/moc_DeclarativeAuthOperation.cpp:426
 #9  0xb689a24c in ?? () from /usr/lib/libQt5Qml.so.5
 ```
 
