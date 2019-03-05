@@ -38,6 +38,7 @@ According to [telepathy freedesktop org debugging manuals](https://telepathy.fre
 ### See also
 
 [Debug tools roadmap](https://github.com/TelepathyIM/telepathy-qt/wiki/Roadmap#1-debugging-tools)
+[Debug on Sailfish OS](https://github.com/TelepathyIM/wiki/wiki/Sailfish-OS#debugging)
 
 ## How to add registered connection account to the Telepathy (Matrix connection operator, for example)
 
@@ -53,9 +54,13 @@ Enable account:
 
     mc-tool enable <account name>
 
-## How to test your dev version of the connection operator with system libraries (telepathy-tank, archlinux for example)
+## How to test your dev version of the Connection Manager with system libraries 
 
-### Rebuilding system arch linux package
+### Arch Linux
+
+#### Rebuilding system package
+
+(telepathy-tank for example)
 
 Create some temporary build directory:
 
