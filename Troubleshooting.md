@@ -37,8 +37,8 @@ According to [telepathy freedesktop org debugging manuals](https://telepathy.fre
 
 ### See also
 
-[Debug tools roadmap](https://github.com/TelepathyIM/telepathy-qt/wiki/Roadmap#1-debugging-tools)
-[Debug on Sailfish OS](https://github.com/TelepathyIM/wiki/wiki/Sailfish-OS#debugging)
+- [Debug tools roadmap](https://github.com/TelepathyIM/telepathy-qt/wiki/Roadmap#1-debugging-tools)
+- [Debug on Sailfish OS](https://github.com/TelepathyIM/wiki/wiki/Sailfish-OS#debugging)
 
 ## How to add registered connection account to the Telepathy (Matrix connection operator, for example)
 
