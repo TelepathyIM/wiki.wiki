@@ -1,10 +1,70 @@
-## Recommended Connection Managers (optimized for SFOS)
+## Debugging
 
-## Extra stuff
+### Increase the debug level
 
-### Account settings
+Use logging rules to enable extra debug categories. The [Sailfish OS Cheat Sheet/Diagnostics](https://sailfishos.org/wiki/Sailfish_OS_Cheat_Sheet#Diagnostics) suggests to enable all possible categories:
+```QT_LOGGING_RULES="*.debug=true"```
 
-* [telegram](https://github.com/Kaffeine/sailfish-settings-accounts-extensions-telegram)
+Please take a note that in this case, some projects (e.g. TelegramQt) can dump *a lot* of low-level messages that can contain sensitive data. Follow the recommendations of the affected project developers to get the best noise to signal rate.
+>In case of TelegramQt it makes sense to enable only `telegram.operations.debug=true` category. The output is safe yet useful.
+
+### Crashes
+
+#### coredump
+
+Enable coredump and run the application.
+
+```sh
+ulimit -c unlimited
+jolla-settings
+```
+
+Reproduce the crash and the process will generate `core.$PID` in your home directory (`/home/nemo/core.*`).
+
+#### Interactive debugging
+
+Install the appropriate debugging symbols (e.g. for telegram-qt) and the debugger:
+
+```
+pkcon install telegram-qt-qt5-debuginfo
+pkcon install telegram-qt-qt5-declarative-debuginfo
+pkcon install gdb
+```
+
+Run the application in the debugger:
+```
+gdb jolla-settings
+```
+
+Reproduce crash and then dump backtrace:
+```
+(gdb) bt
+#0  QString (other=..., this=0xbeaa11e4
+    at /usr/include/qt5/QtCore/qstring.h:889
+#1  DcOption (this=0xbeaa11e4)
+    at /usr/src/debug/telegram-qt-0.2.0/TelegramQt/TelegramNamespace.hpp:216
+#2  dcOption (this=0x0)
+    at /usr/src/debug/telegram-qt-0.2.0/TelegramQt/ClientConnection.hpp:21
+#3  Telegram::Client::AuthOperationPrivate::requestAuthCode (this=0xb8bb25a8) 
+    at /usr/src/debug/telegram-qt-0.2.0/TelegramQt/Operations/ClientAuthOperation.cpp:166
+#4  0xad73e244 in Telegram::PendingOperation::start (this=0xb8c879d0)
+    at /usr/src/debug/telegram-qt-0.2.0/TelegramQt/PendingOperation.cpp:37
+#5  0xad76f4d0 in Telegram::Client::AuthOperation::submitPhoneNumber (this=<optimized out>, phoneNumber=...)
+    at /usr/src/debug/telegram-qt-0.2.0/TelegramQt/Operations/ClientAuthOperation.cpp:245
+#6  0xad820cbc in Telegram::Client::DeclarativeAuthOperation::submitPhoneNumber (this=0xb8a65410, phoneNumber=...)
+    at /usr/src/debug/telegram-qt-0.2.0/imports/TelegramQtQml/DeclarativeAuthOperation.cpp:130
+#7  0xad823e4e in Telegram::Client::DeclarativeAuthOperation::qt_static_metacall (...)
+    at /usr/src/debug/telegram-qt-0.2.0/build/imports/TelegramQtQml/moc_DeclarativeAuthOperation.cpp:246
+#8  0xad825008 in Telegram::Client::DeclarativeAuthOperation::qt_metacall (...)
+    at /usr/src/debug/telegram-qt-0.2.0/build/imports/TelegramQtQml/moc_DeclarativeAuthOperation.cpp:426
+#9  0xb689a24c in ?? () from /usr/lib/libQt5Qml.so.5
+```
+
+Create an issue (or find the appropriate one) and post the backtrace. This information is incredibly useful because it contains the exact line number of the crash stack.
+
+## Account settings
+
+* [telegram](https://github.com/TelepathyIM/sailfish-settings-accounts-extensions-telegram)
 * [matrix](https://github.com/a-andreyev/sailfish-settings-accounts-extensions-matrix)
 
 ## Sailfish OS Messaging stack
