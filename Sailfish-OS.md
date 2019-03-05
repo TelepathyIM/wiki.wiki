@@ -8,22 +8,33 @@ Use logging rules to enable extra debug categories. The [Sailfish OS Cheat Sheet
 Please take a note that in this case, some projects (e.g. TelegramQt) can dump *a lot* of low-level messages that can contain sensitive data. Follow the recommendations of the affected project developers to get the best noise to signal rate.
 >In case of TelegramQt it makes sense to enable only `telegram.operations.debug=true` category. The output is safe yet useful.
 
-### Crashes
+### How to debug a crash
 
-#### coredump
+#### Install packages with debug information
 
-Enable coredump and run the application.
+Install the appropriate debugging symbols (e.g. for `telegram-qt`):
+
+```
+pkcon install telegram-qt-qt5-debuginfo
+pkcon install telegram-qt-qt5-declarative-debuginfo
+```
+
+#### Generate a dump file
+
+Enable `coredump` and run the affected application (e.g. `jolla-settings`):
 
 ```sh
 ulimit -c unlimited
 jolla-settings
 ```
 
-Reproduce the crash and the process will generate `core.$PID` in your home directory (`/home/nemo/core.*`).
+Reproduce the crash so the process will generate `core.$PID` in your home directory (`/home/nemo/core.*`).
+
+The resulted file contains the process execution and memory state and can be loaded via the debugger (see below).
 
 #### Interactive debugging
 
-Install the appropriate debugging symbols (e.g. for telegram-qt) and the debugger:
+1. Install the appropriate debugging symbols (e.g. for telegram-qt) and the debugger:
 
 ```
 pkcon install telegram-qt-qt5-debuginfo
@@ -31,12 +42,17 @@ pkcon install telegram-qt-qt5-declarative-debuginfo
 pkcon install gdb
 ```
 
-Run the application in the debugger:
+2. Run the application in the debugger and trigger a crash:
 ```
 gdb jolla-settings
 ```
 
-Reproduce crash and then dump backtrace:
+3. (or) Load a core dump file
+```
+gdb jolla-settings /home/nemo/core.12345
+```
+
+4. Dump the backtrace:
 ```
 (gdb) bt
 #0  QString (other=..., this=0xbeaa11e4
@@ -60,7 +76,7 @@ Reproduce crash and then dump backtrace:
 #9  0xb689a24c in ?? () from /usr/lib/libQt5Qml.so.5
 ```
 
-Create an issue (or find the appropriate one) and post the backtrace. This information is incredibly useful because it contains the exact line number of the crash stack.
+This information is incredibly useful because it contains the exact line number of the crash stack.
 
 ## Account settings
 
