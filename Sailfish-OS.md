@@ -54,9 +54,9 @@ Reproduce crash and then dump backtrace:
 #6  0xad820cbc in Telegram::Client::DeclarativeAuthOperation::submitPhoneNumber (...)
     at /usr/src/debug/telegram-qt-0.2.0/imports/DeclarativeAuthOperation.cpp:130
 #7  0xad823e4e in Telegram::Client::DeclarativeAuthOperation::qt_static_metacall (...)
-    at /usr/src/debug/telegram-qt-0.2.0/build/imports/moc_DeclarativeAuthOperation.cpp:246
+    at /usr/src/debug/telegram-qt-0.2.0/build/imports/moc_DeclarativeAuthOperation.cpp
 #8  0xad825008 in Telegram::Client::DeclarativeAuthOperation::qt_metacall (...)
-    at /usr/src/debug/telegram-qt-0.2.0/build/imports/moc_DeclarativeAuthOperation.cpp:426
+    at /usr/src/debug/telegram-qt-0.2.0/build/imports/moc_DeclarativeAuthOperation.cpp
 #9  0xb689a24c in ?? () from /usr/lib/libQt5Qml.so.5
 ```
 
