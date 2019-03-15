@@ -41,10 +41,6 @@ Telepathy CM: does not exist
 
 Telepathy CM: does not exist
 
-## Discord
-
-Telepathy CM: does not exist
-
 ## Briar
 
 Telepathy CM: does not exist
