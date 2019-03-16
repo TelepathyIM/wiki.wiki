@@ -1,11 +1,11 @@
 ## Content
-1. [Messaging stack](#KDE-Telepathy-Messaging-stack)
+1. [Messaging stack](#Messaging-stack)
    * [Dependencies](#Dependencies)
    * [Base components](#Base-components)
    * [Extra components](#Extra-components)
 1. [Links](#Links)
 
-## KDE Telepathy Messaging stack
+## Messaging stack
 
 ### Dependencies
 * libaccounts-glib
