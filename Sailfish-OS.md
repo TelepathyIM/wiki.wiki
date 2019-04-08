@@ -18,6 +18,7 @@
 * [libsignon](https://git.merproject.org/mer-core/libsignon)
 * [qtpim](https://git.merproject.org/mer-core/qtpim)
 * [qtcontacts-sqlite](https://git.merproject.org/mer-core/qtcontacts-sqlite)
+* [telepathy-ring](https://git.merproject.org/mer-core/telepathy-ring) (Telephony)
 
 ### Closed source part
 * sailfish-components-accounts-qt5
