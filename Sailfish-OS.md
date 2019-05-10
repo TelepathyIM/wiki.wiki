@@ -3,7 +3,7 @@
    * [Open source part](#open-source-part)
    * [Closed source part](#closed-source-part)
 2. [Account settings extensions](#account-settings-extensions)
-3. [Debugging](#debugging)
+3. [Troubleshooting](#troubleshooting)
 
 ## Messaging stack
 
@@ -34,7 +34,7 @@
 * [telegram](https://github.com/TelepathyIM/sailfish-settings-accounts-extensions-telegram)
 * [matrix](https://github.com/a-andreyev/sailfish-settings-accounts-extensions-matrix)
 
-## Debugging
+## Troubleshooting
 
 ### Increase the debug level
 
