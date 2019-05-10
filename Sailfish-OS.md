@@ -36,6 +36,10 @@
 
 ## Troubleshooting
 
+### Work with communication history
+
+https://sailfishos.org/wiki/Sailfish_OS_Cheat_Sheet#Messages
+
 ### Increase the debug level
 
 Use logging rules to enable extra debug categories. The [Sailfish OS Cheat Sheet/Diagnostics](https://sailfishos.org/wiki/Sailfish_OS_Cheat_Sheet#Diagnostics) suggests to enable all possible categories:
