@@ -10,8 +10,8 @@
 ### Open source part
 * [nemo-qml-plugin-contacts](https://git.merproject.org/mer-core/nemo-qml-plugin-contacts/)
 * [libcontacts](https://git.merproject.org/mer-core/libcontacts) provides a contact cache and various helper functions (`Seaside` classes). Should be merged to nemo-qml-plugin-contacts.
-* [libcommhistory](https://git.merproject.org/mer-core/libcommhistory)
-* [commhistory-daemon](https://git.merproject.org/mer-core/commhistory-daemon)
+* [libcommhistory](https://git.merproject.org/mer-core/libcommhistory) is a library that provides access to the conversations and calls history
+* [commhistory-daemon](https://git.merproject.org/mer-core/commhistory-daemon) is a TelepathyQt client that stores message
 * [contactsd](https://git.merproject.org/mer-core/contactsd) is a daemon used to fetch contacts information from various sources and add them to tracker.
 * [libaccounts-glib](https://git.merproject.org/mer-core/libaccounts-glib)
 * [libaccounts-qt](https://git.merproject.org/mer-core/libaccounts-qt5) (libaccounts-glib wrapper)
