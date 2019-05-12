@@ -42,6 +42,10 @@
 
 Sailfish OS provides `commhistory-tool` to get low-level information about contacts, groups, calls, and messages.
 
+Remove all messages and contacts:
+
+`commhistory-tool deleteall -groups`
+
 See also: [Sailfish_OS_Cheat_Sheet#Messages](https://sailfishos.org/wiki/Sailfish_OS_Cheat_Sheet#Messages)
 
 #### Direct dump from the SQL database
