@@ -36,9 +36,17 @@
 
 ## Troubleshooting
 
-### Work with communication history
+### Low-level info about communication history
 
-https://sailfishos.org/wiki/Sailfish_OS_Cheat_Sheet#Messages
+#### commhistory-tool
+
+Sailfish OS provides `commhistory-tool` to get low-level information about contacts, groups, calls, and messages.
+
+See also: [Sailfish_OS_Cheat_Sheet#Messages](https://sailfishos.org/wiki/Sailfish_OS_Cheat_Sheet#Messages)
+
+#### Direct dump from the SQL database
+
+`sqlite3 /home/nemo/.local/share/commhistory/commhistory.db`
 
 ### Increase the debug level
 
