@@ -46,6 +46,10 @@ Remove all messages and contacts:
 
 `commhistory-tool deleteall -groups`
 
+Run commhistory in debug mode:
+- in user console: `$ killall commhistoryd; commhistoryd -d`
+- in root (devel-su) console: `# journalctl -t COMMHISTORYD -fa`
+
 See also: [Sailfish_OS_Cheat_Sheet#Messages](https://sailfishos.org/wiki/Sailfish_OS_Cheat_Sheet#Messages)
 
 #### Direct dump from the SQL database
