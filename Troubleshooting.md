@@ -54,6 +54,10 @@ Enable account:
 
     mc-tool enable <account name>
 
+Set status to online:
+
+    mc-tool request <account name> online
+
 ## How to test your dev version of the Connection Manager with system libraries 
 
 ### Arch Linux
