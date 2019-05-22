@@ -25,11 +25,11 @@
 * [telepathy-ring](https://git.merproject.org/mer-core/telepathy-ring) (Telephony)
 
 ### Closed source part
-* sailfish-components-accounts-qt5
-* sailfish-components-contacts-qt5
+* sailfish-components-accounts-qt5 (declarative wrapper around libaccounts-qt and libsignon-qt)
+* sailfish-components-contacts-qt5 (mostly QML files + small helpers for qtpim and system-wide presence)
 * jolla-settings-accounts
 * jolla-settings-system (Presence page)
-* jolla-messages
+* jolla-messages (mostly QML files ontop of nemo-qml-plugin-contacts)
 * jolla-contacts
 * jolla-signon-ui
 
