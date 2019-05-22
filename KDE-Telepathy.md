@@ -7,7 +7,14 @@
 
 ## Messaging stack
 
+### Base telepathy stack
+* telepathy-glib
+* mission-control-5
+* telepathy-logger
+
 ### Dependencies
+* telepathy-qt
+* telepathy-logger-qt (Qt wrapper for telepathy-logger)
 * libaccounts-glib
 * libaccounts-qt (libaccounts-glib wrapper)
 * libsignon
@@ -17,13 +24,13 @@
 * ktp-common-internals
 * ktp-kded-module provides basic workspace integration
 * ktp-accounts-kcm
-* ktp-auth-handler
+* ktp-auth-handler handles SASLAuthentication channels
 
 ### Base components
 * ktp-contact-list
 * ktp-text-ui provides text chat window
 * ktp-log-viewer (in ktp-text-ui repo)
-* ktp-filetransfer-handler
+* ktp-filetransfer-handler accepts FileTransfer channels
 * ktp-approver notifies about new channels
 
 ### Extra components
