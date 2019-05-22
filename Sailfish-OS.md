@@ -7,6 +7,10 @@
 
 ## Messaging stack
 
+### Base telepathy stack
+* telepathy-glib
+* mission-control-5
+
 ### Open source part
 * [nemo-qml-plugin-contacts](https://git.merproject.org/mer-core/nemo-qml-plugin-contacts/)
 * [libcontacts](https://git.merproject.org/mer-core/libcontacts) provides a contact cache and various helper functions (`Seaside` classes). Should be merged to nemo-qml-plugin-contacts.
