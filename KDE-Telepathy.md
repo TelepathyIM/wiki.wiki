@@ -14,7 +14,7 @@
 
 ### Dependencies
 * telepathy-qt
-* telepathy-logger-qt (Qt wrapper for telepathy-logger)
+* telepathy-logger-qt provides Qt API to access (glib-based) telepathy-logger
 * libaccounts-glib
 * libaccounts-qt (libaccounts-glib wrapper)
 * libsignon
