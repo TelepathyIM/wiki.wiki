@@ -19,6 +19,7 @@
 * libaccounts-qt (libaccounts-glib wrapper)
 * libsignon
 * kaccounts-integration ("Administer web accounts for the sites and services across the Plasma desktop")
+* kpeople provides unified API to access contacts from different sources
 
 ### Must have components
 * ktp-common-internals
