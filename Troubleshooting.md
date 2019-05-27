@@ -23,11 +23,11 @@ According to [telepathy freedesktop org debugging manuals](https://telepathy.fre
 
     `killall -i mission-control`
 
-3. stop connection operators (matrix telepathy-tank for example):
+3. stop the connection manager (matrix telepathy-tank for example):
 
     `killall -i telepathy-tank`
 
-4. start connection operator with logs output (`tank.log` for example):
+4. start the connection manager with logs output (`tank.log` for example):
 
     `/usr/lib/telepathy/telepathy-tank 2>&1 | tee tank.log`
 
