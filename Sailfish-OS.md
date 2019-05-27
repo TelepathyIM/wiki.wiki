@@ -33,6 +33,10 @@
 * jolla-contacts
 * jolla-signon-ui
 
+### See also
+
+https://sailfishos.org/wiki/Telepathy_Framework
+
 ## Account settings extensions
 
 * [telegram](https://github.com/TelepathyIM/sailfish-settings-accounts-extensions-telegram)
