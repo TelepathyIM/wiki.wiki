@@ -10,6 +10,7 @@
 ### Base telepathy stack
 * telepathy-glib
 * mission-control-5
+* telepathy-qt (reproduced at [mer-fork](https://github.com/TelepathyIM/telepathy-qt/tree/mer-fork) branch)
 
 ### Open source part
 * [nemo-qml-plugin-contacts](https://git.merproject.org/mer-core/nemo-qml-plugin-contacts/)
