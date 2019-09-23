@@ -24,3 +24,9 @@ MC_TP_DEBUG=type
        undocumented  options  (which may change from telepathy-glib release to release) to
        filter the output. See telepathy-glib source code for the available options.
 ```
+
+Full debug mode:
+```
+killall mission-control-5
+G_MESSAGES_DEBUG=all MC_DEBUG=all /usr/libexec/mission-control-5
+```
