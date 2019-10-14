@@ -133,12 +133,12 @@ gdb jolla-settings /home/nemo/core.12345
     at /usr/src/debug/telegram-qt-0.2.0/TelegramQt/PendingOperation.cpp:37
 #5  0xad76f4d0 in Telegram::Client::AuthOperation::submitPhoneNumber (...)
     at /usr/src/debug/telegram-qt-0.2.0/TelegramQt/ClientAuthOperation.cpp:245
-#6  0xad820cbc in Telegram::Client::DeclarativeAuthOperation::submitPhoneNumber (...)
-    at /usr/src/debug/telegram-qt-0.2.0/imports/DeclarativeAuthOperation.cpp:130
-#7  0xad823e4e in Telegram::Client::DeclarativeAuthOperation::qt_static_metacall (...)
-    at /usr/src/debug/telegram-qt-0.2.0/build/imports/moc_DeclarativeAuthOperation.cpp
-#8  0xad825008 in Telegram::Client::DeclarativeAuthOperation::qt_metacall (...)
-    at /usr/src/debug/telegram-qt-0.2.0/build/imports/moc_DeclarativeAuthOperation.cpp
+#6  0xad820cbc in Telegram::Client::DeclarativeOperation::submitPhoneNumber (...)
+    at /usr/src/debug/telegram-qt-0.2.0/imports/DeclarativeOperation.cpp:130
+#7  0xad823e4e in Telegram::Client::DeclarativeOperation::qt_static_metacall (...)
+    at /usr/src/debug/telegram-qt-0.2.0/build/imports/moc_DeclarativeOperation.cpp
+#8  0xad825008 in Telegram::Client::DeclarativeOperation::qt_metacall (...)
+    at /usr/src/debug/telegram-qt-0.2.0/build/imports/moc_DeclarativeOperation.cpp
 #9  0xb689a24c in ?? () from /usr/lib/libQt5Qml.so.5
 ```
 
