@@ -8,9 +8,9 @@
 ## Messaging stack
 
 ### Base telepathy stack
-* telepathy-glib
-* mission-control-5
-* telepathy-qt (reproduced at [mer-fork](https://github.com/TelepathyIM/telepathy-qt/tree/mer-fork) branch)
+* [telepathy-glib](https://git.sailfishos.org/mer-core/telepathy-glib)
+* [mission-control-5](https://git.sailfishos.org/mer-core/telepathy-mission-control)
+* [telepathy-qt](https://git.sailfishos.org/mer-core/telepathy-qt) (reproduced at [mer-fork](https://github.com/TelepathyIM/telepathy-qt/tree/mer-fork) branch)
 
 ### Open source part
 * [nemo-qml-plugin-contacts](https://git.sailfishos.org/mer-core/nemo-qml-plugin-contacts/)
