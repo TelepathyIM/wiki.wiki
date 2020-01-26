@@ -90,4 +90,4 @@ Install local package (specify exact new package name, not `telepathy-tank-git-r
 
 ## See also
 
-- [Debug on Sailfish OS](https://github.com/TelepathyIM/wiki/wiki/Sailfish-OS#troubleshooting)
+- Sailfish OS-specific [troubleshooting page](https://github.com/TelepathyIM/wiki/wiki/Sailfish-OS#troubleshooting)
