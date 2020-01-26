@@ -35,11 +35,6 @@ According to [telepathy freedesktop org debugging manuals](https://telepathy.fre
 
     `G_MESSAGES_DEBUG=all MC_DEBUG=all /usr/lib/telepathy/mission-control-5 2>&1 | tee mc.log`
 
-### See also
-
-- [Debug tools roadmap](https://github.com/TelepathyIM/telepathy-qt/wiki/Roadmap#1-debugging-tools)
-- [Debug on Sailfish OS](https://github.com/TelepathyIM/wiki/wiki/Sailfish-OS#debugging)
-
 ## How to add registered connection account to the Telepathy (Matrix connection operator, for example)
 
 According to [tank.manager](https://github.com/TelepathyIM/telepathy-tank/blob/master/src/tank.manager) via `mc-tool` from `telepathy-mission-control`:
@@ -92,3 +87,7 @@ Run `makepkg` specifying you local git path:
 Install local package (specify exact new package name, not `telepathy-tank-git-r*.pkg.tar.xz`:
 
     # pacman -U telepathy-tank-git-r*.pkg.tar.xz
+
+## See also
+
+- [Debug on Sailfish OS](https://github.com/TelepathyIM/wiki/wiki/Sailfish-OS#troubleshooting)
