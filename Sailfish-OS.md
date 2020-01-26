@@ -56,6 +56,12 @@ Remove all messages and contacts:
 
 `commhistory-tool deleteall -groups`
 
+Remove all messages and contacts for a specific account (replace `$ACCOUNT_NAME` by the account):
+
+```
+commhistory-tool listgroups /org/freedesktop/Telepathy/Account/$ACCOUNT_NAME |grep "^Group "|cut -d ' ' -f 2|xargs -n 1 commhistory-tool deletegroup
+```
+
 Run commhistory in debug mode:
 - in user console: `$ killall commhistoryd; commhistoryd -d`
 - in root (devel-su) console: `# journalctl -t COMMHISTORYD -fa`
