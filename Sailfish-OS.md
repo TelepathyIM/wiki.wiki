@@ -78,7 +78,7 @@ Use logging rules to enable extra debug categories. The [Sailfish OS Cheat Sheet
 ```QT_LOGGING_RULES="*.debug=true"```
 
 Please take a note that in this case, some projects (e.g. TelegramQt) can dump *a lot* of low-level messages that can contain sensitive data. Follow the recommendations of the affected project developers to get the best noise to signal rate.
->In case of TelegramQt it makes sense to enable only `telegram.operations.debug=true` category. The output is safe yet useful.
+>In case of TelegramQt it makes sense to enable only some categories, e.g. operations: `telegram.operations.debug=true` category. The output is safe yet useful.
 
 ### How to debug a crash
 
