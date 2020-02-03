@@ -1,18 +1,18 @@
-## Content
+# Content
 1. [Messaging stack](#Messaging-stack)
    * [Open source part](#open-source-part)
    * [Closed source part](#closed-source-part)
 2. [Account settings extensions](#account-settings-extensions)
 3. [Troubleshooting](#troubleshooting)
 
-## Messaging stack
+# Messaging stack
 
-### Base telepathy stack
+## Base telepathy stack
 * [telepathy-glib](https://git.sailfishos.org/mer-core/telepathy-glib)
 * [mission-control-5](https://git.sailfishos.org/mer-core/telepathy-mission-control)
 * [telepathy-qt](https://git.sailfishos.org/mer-core/telepathy-qt) (reproduced at [mer-fork](https://github.com/TelepathyIM/telepathy-qt/tree/mer-fork) branch)
 
-### Open source part
+## Open source part
 * [nemo-qml-plugin-contacts](https://git.sailfishos.org/mer-core/nemo-qml-plugin-contacts/)
 * [libcontacts](https://git.sailfishos.org/mer-core/libcontacts) provides a contact cache and various helper functions (`Seaside` classes). Should be merged to nemo-qml-plugin-contacts.
 * [libcommhistory](https://git.sailfishos.org/mer-core/libcommhistory) is a library that provides access to the conversations and calls history
@@ -25,7 +25,7 @@
 * [qtcontacts-sqlite](https://git.sailfishos.org/mer-core/qtcontacts-sqlite)
 * [telepathy-ring](https://git.sailfishos.org/mer-core/telepathy-ring) (Telephony)
 
-### Closed source part
+## Closed source part
 * sailfish-components-accounts-qt5 (declarative wrapper around libaccounts-qt and libsignon-qt)
 * sailfish-components-contacts-qt5 (mostly QML files + small helpers for qtpim and system-wide presence)
 * jolla-settings-accounts
@@ -34,21 +34,21 @@
 * jolla-contacts
 * jolla-signon-ui
 
-### See also
+## See also
 
 * https://sailfishos.org/wiki/Telepathy_Framework
 * https://sailfishos.org/wiki/Cellular_Telephony_Architecture
 
-## Account settings extensions
+# Account settings extensions
 
 * [telegram](https://github.com/TelepathyIM/sailfish-settings-accounts-extensions-telegram)
 * [matrix](https://github.com/a-andreyev/sailfish-settings-accounts-extensions-matrix)
 
-## Troubleshooting
+# Troubleshooting
 
-### Low-level info about communication history
+## Low-level info about communication history
 
-#### commhistory-tool
+### commhistory-tool
 
 Sailfish OS provides `commhistory-tool` to get low-level information about contacts, groups, calls, and messages.
 
@@ -68,11 +68,11 @@ Run commhistory in debug mode:
 
 See also: [Sailfish_OS_Cheat_Sheet#Messages](https://sailfishos.org/wiki/Sailfish_OS_Cheat_Sheet#Messages)
 
-#### Direct dump from the SQL database
+### Direct dump from the SQL database
 
 `sqlite3 /home/nemo/.local/share/commhistory/commhistory.db`
 
-### Increase the debug level
+## Increase the debug level
 
 Use logging rules to enable extra debug categories. The [Sailfish OS Cheat Sheet/Diagnostics](https://sailfishos.org/wiki/Sailfish_OS_Cheat_Sheet#Diagnostics) suggests to enable all possible categories:
 ```QT_LOGGING_RULES="*.debug=true"```
@@ -80,9 +80,9 @@ Use logging rules to enable extra debug categories. The [Sailfish OS Cheat Sheet
 Please take a note that in this case, some projects (e.g. TelegramQt) can dump *a lot* of low-level messages that can contain sensitive data. Follow the recommendations of the affected project developers to get the best noise to signal rate.
 >In case of TelegramQt it makes sense to enable only some categories, e.g. operations: `telegram.operations.debug=true` category. The output is safe yet useful.
 
-### How to debug a crash
+## How to debug a crash
 
-#### Install packages with debug information
+### Install packages with debug information
 
 Install the appropriate debugging symbols (e.g. for `telegram-qt`):
 
@@ -91,7 +91,7 @@ pkcon install telegram-qt-qt5-debuginfo
 pkcon install telegram-qt-qt5-declarative-debuginfo
 ```
 
-#### Generate a dump file
+### Generate a dump file
 
 Enable `coredump` and run the affected application (e.g. `jolla-settings`):
 
@@ -104,7 +104,7 @@ Reproduce the crash so the process will generate `core.$PID` in your home direct
 
 The resulted file contains the process execution and memory state and can be loaded via the debugger (see below).
 
-#### Interactive debugging
+### Interactive debugging
 
 1. Install the appropriate debugging symbols (e.g. for telegram-qt) and the debugger:
 
