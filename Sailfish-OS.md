@@ -74,11 +74,48 @@ See also: [Sailfish_OS_Cheat_Sheet#Messages](https://sailfishos.org/wiki/Sailfis
 
 ## Increase the debug level
 
+### Qt-based applications
 Use logging rules to enable extra debug categories. The [Sailfish OS Cheat Sheet/Diagnostics](https://sailfishos.org/wiki/Sailfish_OS_Cheat_Sheet#Diagnostics) suggests to enable all possible categories:
 ```QT_LOGGING_RULES="*.debug=true"```
 
 Please take a note that in this case, some projects (e.g. TelegramQt) can dump *a lot* of low-level messages that can contain sensitive data. Follow the recommendations of the affected project developers to get the best noise to signal rate.
 >In case of TelegramQt it makes sense to enable only some categories, e.g. operations: `telegram.operations.debug=true` category. The output is safe yet useful.
+
+### Mission Control
+
+#### Via journalctl
+
+1. Adjust the unit configuration to enable messages:
+```diff
+ [Service]
+ ExecStart=/usr/bin/invoker --type=generic /usr/libexec/mission-control-5
+ Type=dbus
+ BusName=org.freedesktop.Telepathy.MissionControl5
++Environment="MC_DEBUG=all"
++Environment="G_MESSAGES_DEBUG=all"
+
+ [Install]
+```
+2. Reload the configuration and restart the service
+
+```
+systemctl-user daemon-reload
+systemctl-user restart mission-control-5
+```
+
+3. Monitor and get the logs
+
+```
+journalctl /usr/libexec/mission-control-5 -f -n 100
+```
+
+#### Manually
+
+Use the follow snippet to manually start mission-control and redirect logs to mc.log:
+```
+killall -i mission-control
+G_MESSAGES_DEBUG=all MC_DEBUG=all /usr/lib/telepathy/mission-control-5 2>&1 | tee mc.log
+```
 
 ## How to debug a crash
 
