@@ -41,6 +41,10 @@
 - Telepathy CM: does not exist
 - Protocol description: https://api.mattermost.com
 
+## Mumble
+- Telepathy CM: does not exist
+- Official client source code: [github.com/mumble-voip/mumble](https://github.com/mumble-voip/mumble/tree/master/src/mumble) (C++/Qt)
+
 ## Rocket.Chat
 - Telepathy CM: does not exist
 - Protocol description: https://rocket.chat/docs/developer-guides/rest-api/chat
