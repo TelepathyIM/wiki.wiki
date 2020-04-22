@@ -1,6 +1,4 @@
-## For developers
-
-(including packagers)
+## For developers (including packagers)
 
 Matrix room for Telepathy services and clients development:
 
