@@ -18,13 +18,15 @@ MC_DEBUG=all or MC_DEBUG=category[,category...]
        Control and telepathy-glib source code for the available categories.
 
 MC_DEBUG=level
-       Set  a  numeric  debug  level  for Mission Control itself (but not telepathy-glib).
-       Level 0 logs nothing, level 1 logs most messages, and level 2 logs all messages.
+       Set a numeric debug level for Mission Control itself (but not
+       telepathy-glib). Level 0 logs nothing, level 1 logs most messages,
+       and level 2 logs all messages.
 
 MC_TP_DEBUG=type
-       May be set  to  "all"  for  full  debug  output  from  telepathy-glib,  or  various
-       undocumented  options  (which may change from telepathy-glib release to release) to
-       filter the output. See telepathy-glib source code for the available options.
+       May be set to "all" for full debug output from telepathy-glib,
+       or various undocumented  options  (which may change from
+       telepathy-glib release to release) to filter the output. See
+       telepathy-glib source code for the available options.
 ```
 
 Full debug mode:
