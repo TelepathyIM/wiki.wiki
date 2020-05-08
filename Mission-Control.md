@@ -8,7 +8,7 @@ Environment variables:
 - MC_LOGFILE
 - MC_TP_DEBUG
 
-Typical ACCOUNT_DIR is `~/.local/share/telepathy/mission-control/`.
+Typical `ACCOUNT_DIR` is `~/.local/share/telepathy/mission-control/`.
 
 ```
 MC_DEBUG=all or MC_DEBUG=category[,category...]
