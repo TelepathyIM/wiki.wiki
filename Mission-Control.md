@@ -8,6 +8,8 @@ Environment variables:
 - MC_LOGFILE
 - MC_TP_DEBUG
 
+Typical ACCOUNT_DIR is `~/.local/share/telepathy/mission-control/`.
+
 ```
 MC_DEBUG=all or MC_DEBUG=category[,category...]
        May be set to "all" for full debug output from Mission Control and  telepathy-glib,
