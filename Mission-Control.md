@@ -23,10 +23,10 @@ MC_DEBUG=level
        and level 2 logs all messages.
 
 MC_TP_DEBUG=type
-       May be set to "all" for full debug output from telepathy-glib,
-       or various undocumented  options  (which may change from
-       telepathy-glib release to release) to filter the output. See
-       telepathy-glib source code for the available options.
+       May be set to "all" for full debug output from telepathy-glib, or various
+       undocumented  options (which may change from telepathy-glib release to
+       release) to filter the output. See telepathy-glib source code for the
+       available options.
 ```
 
 Full debug mode:
