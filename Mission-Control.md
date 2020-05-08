@@ -12,10 +12,10 @@ Typical `ACCOUNT_DIR` is `~/.local/share/telepathy/mission-control/`.
 
 ```
 MC_DEBUG=all or MC_DEBUG=category[,category...]
-       May be set to "all" for full debug output from Mission Control and  telepathy-glib,
-       or  various  undocumented category names (which may change from release to release)
-       to filter the output. See Mission Control and telepathy-glib source  code  for  the
-       available categories.
+       May be set to "all" for full debug output from Mission Control and
+       telepathy-glib, or  various  undocumented category names (which may
+       change from release to release) to filter the output. See Mission
+       Control and telepathy-glib source code for the available categories.
 
 MC_DEBUG=level
        Set  a  numeric  debug  level  for Mission Control itself (but not telepathy-glib).
