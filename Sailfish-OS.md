@@ -37,6 +37,7 @@
 ## See also
 
 * https://sailfishos.org/wiki/Telepathy_Framework
+* https://sailfishos.org/wiki/Telephony
 * https://sailfishos.org/wiki/Cellular_Telephony_Architecture
 
 # Account settings extensions
