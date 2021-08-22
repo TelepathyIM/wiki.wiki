@@ -4,6 +4,9 @@
 - Telepathy CM (Qt): [telepathy-ofono](https://github.com/ubports/telepathy-ofono)
 - Telepathy CM (glib): [telepathy-ring](https://git.merproject.org/mer-core/telepathy-ring)
 
+## SIP
+- Telepathy CM (glib): [telepathy-rakia](https://github.com/TelepathyIM/telepathy-rakia)
+
 ## XMPP (Jabber)
 - Telepathy CM (Qt): [telepathy-nonsense](https://github.com/TelepathyIM/telepathy-nonsense)
 - Telepathy CM (glib): [telepathy-gabble](https://github.com/TelepathyIM/telepathy-glib)
