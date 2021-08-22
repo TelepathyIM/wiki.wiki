@@ -16,6 +16,12 @@
 - Telepathy CM (Qt): [telepathy-morse](https://github.com/TelepathyIM/telepathy-morse)
 - Protocol description: https://core.telegram.org
 
+## Delta Chat
+- Telepathy CM: https://code.ur.gs/lupine/telepathy-padfoot/
+- Protocol description: https://github.com/deltachat/deltachat-core-rust/blob/master/spec.md
+- Notable KDE/Qt client implementation: https://git.sr.ht/~link2xt/kdeltachat 
+
+
 ## Matrix (Riot)
 - Telepathy CM (Qt): [telepathy-tank](https://github.com/TelepathyIM/telepathy-tank)
 - Protocol description: https://matrix.org/docs/spec
