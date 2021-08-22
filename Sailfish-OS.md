@@ -24,6 +24,7 @@
 * [qtpim](https://git.sailfishos.org/mer-core/qtpim)
 * [qtcontacts-sqlite](https://git.sailfishos.org/mer-core/qtcontacts-sqlite)
 * [telepathy-ring](https://git.sailfishos.org/mer-core/telepathy-ring) (Telephony)
+* [voicecall](https://github.com/sailfishos/voicecall) is a daemon (and QML plugin) for implementing dialer UIs. The dialer instructs _voicecall-manager_ to make calls, which then subsequently uses plugins (such as an ofono backend, for instance) to make the actual call.
 
 ## Closed source part
 * sailfish-components-accounts-qt5 (declarative wrapper around libaccounts-qt and libsignon-qt)
