@@ -6,6 +6,7 @@
 
 ## SIP
 - Telepathy CM (glib): [telepathy-rakia](https://github.com/TelepathyIM/telepathy-rakia)
+- Telepathy CM (Qt): [telepathy-resiprocate](https://github.com/resiprocate/resiprocate/tree/master/apps/telepathy)
 
 ## XMPP (Jabber)
 - Telepathy CM (Qt): [telepathy-nonsense](https://github.com/TelepathyIM/telepathy-nonsense)
