@@ -8,22 +8,22 @@
 # Messaging stack
 
 ## Base telepathy stack
-* [telepathy-glib](https://git.sailfishos.org/mer-core/telepathy-glib)
-* [mission-control-5](https://git.sailfishos.org/mer-core/telepathy-mission-control)
-* [telepathy-qt](https://git.sailfishos.org/mer-core/telepathy-qt) (reproduced at [mer-fork](https://github.com/TelepathyIM/telepathy-qt/tree/mer-fork) branch)
+* [telepathy-glib](https://github.com/sailfishos/telepathy-glib)
+* [mission-control-5](https://github.com/sailfishos/telepathy-mission-control)
+* [telepathy-qt](https://github.com/sailfishos/telepathy-qt) (reproduced at [mer-fork](https://github.com/TelepathyIM/telepathy-qt/tree/mer-fork) branch)
 
 ## Open source part
-* [nemo-qml-plugin-contacts](https://git.sailfishos.org/mer-core/nemo-qml-plugin-contacts/)
-* [libcontacts](https://git.sailfishos.org/mer-core/libcontacts) provides a contact cache and various helper functions (`Seaside` classes). Should be merged to nemo-qml-plugin-contacts.
-* [libcommhistory](https://git.sailfishos.org/mer-core/libcommhistory) is a library that provides access to the conversations and calls history
-* [commhistory-daemon](https://git.sailfishos.org/mer-core/commhistory-daemon) is a TelepathyQt client that stores message
-* [contactsd](https://git.sailfishos.org/mer-core/contactsd) is a daemon used to fetch contacts information from various sources and add them to tracker.
-* [libaccounts-glib](https://git.sailfishos.org/mer-core/libaccounts-glib)
-* [libaccounts-qt](https://git.sailfishos.org/mer-core/libaccounts-qt5) (libaccounts-glib wrapper)
-* [libsignon](https://git.sailfishos.org/mer-core/libsignon)
-* [qtpim](https://git.sailfishos.org/mer-core/qtpim)
-* [qtcontacts-sqlite](https://git.sailfishos.org/mer-core/qtcontacts-sqlite)
-* [telepathy-ring](https://git.sailfishos.org/mer-core/telepathy-ring) (Telephony)
+* [nemo-qml-plugin-contacts](https://github.com/sailfishos/nemo-qml-plugin-contacts/)
+* [libcontacts](https://github.com/sailfishos/libcontacts) provides a contact cache and various helper functions (`Seaside` classes). Should be merged to [nemo-qml-plugin-contacts](https://github.com/sailfishos/nemo-qml-plugin-contacts).
+* [libcommhistory](https://github.com/sailfishos/libcommhistory) is a library that provides access to the conversations and calls history
+* [commhistory-daemon](https://github.com/sailfishos/commhistory-daemon) is a TelepathyQt client that stores message
+* [contactsd](https://github.com/sailfishos/contactsd) is a daemon used to fetch contacts information from various sources and add them to tracker.
+* [libaccounts-glib](https://github.com/sailfishos/libaccounts-glib)
+* [libaccounts-qt](https://github.com/sailfishos/libaccounts-qt5) (libaccounts-glib wrapper)
+* [libsignon](https://github.com/sailfishos/libsignon)
+* [qtpim](https://github.com/sailfishos/qtpim)
+* [qtcontacts-sqlite](https://github.com/sailfishos/qtcontacts-sqlite)
+* [telepathy-ring](https://github.com/sailfishos/telepathy-ring) (Telephony)
 * [voicecall](https://github.com/sailfishos/voicecall) is a daemon (and QML plugin) for implementing dialer UIs. The dialer instructs _voicecall-manager_ to make calls, which then subsequently uses plugins (such as an ofono backend, for instance) to make the actual call.
 
 ## Closed source part
