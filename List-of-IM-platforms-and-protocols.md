@@ -1,7 +1,7 @@
 # Open or documented protocols
 
 ## GSM
-- Telepathy CM (Qt): [telepathy-ofono](https://github.com/ubports/telepathy-ofono)
+- Telepathy CM (Qt): [telepathy-ofono](https://github.com/ubports/telepathy-ofono) (see also: [Fragmentation story s01e03](https://github.com/TelepathyIM/telepathy-qt/wiki/Connection-Managers#fragmentation-story-s01e03))
 - Telepathy CM (glib): [telepathy-ring](https://git.merproject.org/mer-core/telepathy-ring)
 
 ## SIP
