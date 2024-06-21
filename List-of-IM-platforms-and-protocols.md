@@ -23,7 +23,7 @@
 - Notable KDE/Qt client implementation: https://git.sr.ht/~link2xt/kdeltachat 
 
 
-## Matrix (Riot)
+## Matrix
 - Telepathy CM (Qt): [telepathy-tank](https://github.com/TelepathyIM/telepathy-tank)
 - Protocol description: https://matrix.org/docs/spec
 
